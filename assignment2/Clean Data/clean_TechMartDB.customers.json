@@ -1,0 +1,360 @@
+[{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df955"
+  },
+  "customer_id": "C002",
+  "name": "Vivaan Verma",
+  "email": "vivaan.verma2@example.com",
+  "phone": "+919000000001",
+  "city": "Mumbai",
+  "created_at": "2025-01-08",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df956"
+  },
+  "customer_id": "C003",
+  "name": "Aditya Gupta",
+  "email": "aditya.gupta3@example.com",
+  "phone": "+919000000002",
+  "city": "Bengaluru",
+  "created_at": "2025-01-15",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df957"
+  },
+  "customer_id": "C004",
+  "name": "Vihaan Mehta",
+  "email": "vihaan.mehta4@example.com",
+  "phone": "+919000000003",
+  "city": "Pune",
+  "created_at": "2025-01-22",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df958"
+  },
+  "customer_id": "C005",
+  "name": "Arjun Kapoor",
+  "email": "arjun.kapoor5@example.com",
+  "phone": "+919000000004",
+  "city": "Jaipur",
+  "created_at": "2025-01-29",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df959"
+  },
+  "customer_id": "C006",
+  "name": "Reyansh Singh",
+  "email": "reyansh.singh6@example.com",
+  "phone": "+919000000005",
+  "city": "Hyderabad",
+  "created_at": "2025-02-05",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df95a"
+  },
+  "customer_id": "C007",
+  "name": "Ayaan Patel",
+  "email": "ayaan.patel7@example.com",
+  "phone": "+919000000006",
+  "city": "Chennai",
+  "created_at": "2025-02-12",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df95b"
+  },
+  "customer_id": "C008",
+  "name": "Krishna Reddy",
+  "email": "krishna.reddy8@example.com",
+  "phone": "+919000000007",
+  "city": "Kolkata",
+  "created_at": "2025-02-19",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df95c"
+  },
+  "customer_id": "C009",
+  "name": "Ishaan Nair",
+  "email": "ishaan.nair9@example.com",
+  "phone": "+919000000008",
+  "city": "Ahmedabad",
+  "created_at": "2025-02-26",
+  "is_active": false
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df95d"
+  },
+  "customer_id": "C010",
+  "name": "Shaurya Joshi",
+  "email": "shaurya.joshi10@example.com",
+  "phone": "+919000000009",
+  "city": "Lucknow",
+  "created_at": "2025-03-05",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df95e"
+  },
+  "customer_id": "C011",
+  "name": "Ananya Sharma",
+  "email": "ananya.sharma11@example.com",
+  "phone": "+919000000010",
+  "city": "Delhi",
+  "created_at": "2025-03-12",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df95f"
+  },
+  "customer_id": "C012",
+  "name": "Diya Verma",
+  "email": "diya.verma12@example.com",
+  "phone": "+919000000011",
+  "city": "Mumbai",
+  "created_at": "2025-03-19",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df960"
+  },
+  "customer_id": "C013",
+  "name": "Aadhya Gupta",
+  "email": "aadhya.gupta13@example.com",
+  "phone": "+919000000012",
+  "city": "Bengaluru",
+  "created_at": "2025-03-26",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df961"
+  },
+  "customer_id": "C014",
+  "name": "Myra Mehta",
+  "email": "myra.mehta14@example.com",
+  "phone": "+919000000013",
+  "city": "Pune",
+  "created_at": "2025-04-02",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df962"
+  },
+  "customer_id": "C015",
+  "name": "Sara Kapoor",
+  "email": "sara.kapoor15@example.com",
+  "phone": "+919000000014",
+  "city": "Jaipur",
+  "created_at": "2025-04-09",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df963"
+  },
+  "customer_id": "C016",
+  "name": "Priya Singh",
+  "email": "priya.singh16@example.com",
+  "phone": "+919000000015",
+  "city": "Hyderabad",
+  "created_at": "2025-04-16",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df964"
+  },
+  "customer_id": "C017",
+  "name": "Riya Patel",
+  "email": "riya.patel17@example.com",
+  "phone": "+919000000016",
+  "city": "Chennai",
+  "created_at": "2025-04-23",
+  "is_active": false
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df965"
+  },
+  "customer_id": "C018",
+  "name": "Ira Reddy",
+  "email": "ira.reddy18@example.com",
+  "phone": "+919000000017",
+  "city": "Kolkata",
+  "created_at": "2025-04-30",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df966"
+  },
+  "customer_id": "C019",
+  "name": "Kavya Nair",
+  "email": "kavya.nair19@example.com",
+  "phone": "+919000000018",
+  "city": "Ahmedabad",
+  "created_at": "2025-05-07",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df967"
+  },
+  "customer_id": "C020",
+  "name": "Meera Joshi",
+  "email": "meera.joshi20@example.com",
+  "phone": "+919000000019",
+  "city": "Lucknow",
+  "created_at": "2025-05-14",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df968"
+  },
+  "customer_id": "C021",
+  "name": "Rahul Sharma",
+  "email": "rahul.sharma21@example.com",
+  "phone": "+919000000020",
+  "city": "Delhi",
+  "created_at": "2025-05-21",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df969"
+  },
+  "customer_id": "C022",
+  "name": "Neha Verma",
+  "email": "neha.verma22@example.com",
+  "phone": "+919000000021",
+  "city": "Mumbai",
+  "created_at": "2025-05-28",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df96a"
+  },
+  "customer_id": "C023",
+  "name": "Rohan Gupta",
+  "email": "rohan.gupta23@example.com",
+  "phone": "+919000000022",
+  "city": "Bengaluru",
+  "created_at": "2025-06-04",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df96b"
+  },
+  "customer_id": "C024",
+  "name": "Simran Mehta",
+  "email": "simran.mehta24@example.com",
+  "phone": "+919000000023",
+  "city": "Pune",
+  "created_at": "2025-06-11",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df96c"
+  },
+  "customer_id": "C025",
+  "name": "Karan Kapoor",
+  "email": "karan.kapoor25@example.com",
+  "phone": "+919000000024",
+  "city": "Jaipur",
+  "created_at": "2025-06-18",
+  "is_active": false
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df96d"
+  },
+  "customer_id": "C026",
+  "name": "Pooja Singh",
+  "email": "pooja.singh26@example.com",
+  "phone": "+919000000025",
+  "city": "Hyderabad",
+  "created_at": "2025-06-25",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df96e"
+  },
+  "customer_id": "C027",
+  "name": "Nisha Patel",
+  "email": "nisha.patel27@example.com",
+  "phone": "+919000000026",
+  "city": "Chennai",
+  "created_at": "2025-07-02",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df96f"
+  },
+  "customer_id": "C028",
+  "name": "Aman Reddy",
+  "email": "aman.reddy28@example.com",
+  "phone": "+919000000027",
+  "city": "Kolkata",
+  "created_at": "2025-07-09",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df970"
+  },
+  "customer_id": "C029",
+  "name": "Ishita Nair",
+  "email": "ishita.nair29@example.com",
+  "phone": "+919000000028",
+  "city": "Ahmedabad",
+  "created_at": "2025-07-16",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df971"
+  },
+  "customer_id": "C030",
+  "name": "Dev Joshi",
+  "email": "dev.joshi30@example.com",
+  "phone": "+919000000029",
+  "city": "Lucknow",
+  "created_at": "2025-07-23",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4be9e94e1f5bc42df972"
+  },
+  "customer_id": "C001",
+  "name": "Aarav Sharma",
+  "email": "aarav.sharma1@example.com",
+  "phone": "+919000000000",
+  "city": "Delhi",
+  "created_at": "2025-01-01",
+  "is_active": false
+}]

@@ -1,0 +1,240 @@
+[{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9da"
+  },
+  "product_id": "P001",
+  "name": "Laptop Pro 14",
+  "category": "Laptops",
+  "unit_price_inr": 68500,
+  "stock_quantity": 18,
+  "brand": "ByteWorks",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9db"
+  },
+  "product_id": "P002",
+  "name": "Laptop Air 13",
+  "category": "Laptops",
+  "unit_price_inr": 58900,
+  "stock_quantity": 7,
+  "brand": "SoundPeak",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9dc"
+  },
+  "product_id": "P003",
+  "name": "Gaming Laptop X",
+  "category": "Laptops",
+  "unit_price_inr": 92500,
+  "stock_quantity": 25,
+  "brand": "Pulse",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9dd"
+  },
+  "product_id": "P004",
+  "name": "Business Laptop 15",
+  "category": "Laptops",
+  "unit_price_inr": 72900,
+  "stock_quantity": 30,
+  "brand": "CoreLink",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9de"
+  },
+  "product_id": "P005",
+  "name": "Smartphone A",
+  "category": "Smartphones",
+  "unit_price_inr": 24999,
+  "stock_quantity": 12,
+  "brand": "TechNova",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9df"
+  },
+  "product_id": "P006",
+  "name": "Smartphone B",
+  "category": "Smartphones",
+  "unit_price_inr": 18999,
+  "stock_quantity": 18,
+  "brand": "ByteWorks",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e0"
+  },
+  "product_id": "P007",
+  "name": "Smartphone Pro",
+  "category": "Smartphones",
+  "unit_price_inr": 54999,
+  "stock_quantity": 7,
+  "brand": "SoundPeak",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e1"
+  },
+  "product_id": "P008",
+  "name": "Smartphone Lite",
+  "category": "Smartphones",
+  "unit_price_inr": 12999,
+  "stock_quantity": 25,
+  "brand": "Pulse",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e2"
+  },
+  "product_id": "P009",
+  "name": "Wireless Headphones",
+  "category": "Audio",
+  "unit_price_inr": 3999,
+  "stock_quantity": 30,
+  "brand": "CoreLink",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e3"
+  },
+  "product_id": "P010",
+  "name": "Bluetooth Earbuds",
+  "category": "Audio",
+  "unit_price_inr": 2499,
+  "stock_quantity": 12,
+  "brand": "TechNova",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e4"
+  },
+  "product_id": "P011",
+  "name": "Studio Headphones",
+  "category": "Audio",
+  "unit_price_inr": 7999,
+  "stock_quantity": 18,
+  "brand": "ByteWorks",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e5"
+  },
+  "product_id": "P012",
+  "name": "Bluetooth Speaker",
+  "category": "Audio",
+  "unit_price_inr": 2999,
+  "stock_quantity": 7,
+  "brand": "SoundPeak",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e6"
+  },
+  "product_id": "P013",
+  "name": "Smartwatch Fit",
+  "category": "Wearables",
+  "unit_price_inr": 4999,
+  "stock_quantity": 25,
+  "brand": "Pulse",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e7"
+  },
+  "product_id": "P014",
+  "name": "Smartwatch Pro",
+  "category": "Wearables",
+  "unit_price_inr": 11999,
+  "stock_quantity": 30,
+  "brand": "CoreLink",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e8"
+  },
+  "product_id": "P015",
+  "name": "Fitness Band",
+  "category": "Wearables",
+  "unit_price_inr": 1999,
+  "stock_quantity": 12,
+  "brand": "TechNova",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9e9"
+  },
+  "product_id": "P016",
+  "name": "Tablet 10",
+  "category": "Tablets",
+  "unit_price_inr": 22999,
+  "stock_quantity": 18,
+  "brand": "ByteWorks",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9ea"
+  },
+  "product_id": "P017",
+  "name": "Tablet Pro 12",
+  "category": "Tablets",
+  "unit_price_inr": 42999,
+  "stock_quantity": 7,
+  "brand": "SoundPeak",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9eb"
+  },
+  "product_id": "P018",
+  "name": "Wireless Mouse",
+  "category": "Accessories",
+  "unit_price_inr": 899,
+  "stock_quantity": 25,
+  "brand": "Pulse",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9ec"
+  },
+  "product_id": "P019",
+  "name": "Mechanical Keyboard",
+  "category": "Accessories",
+  "unit_price_inr": 3499,
+  "stock_quantity": 30,
+  "brand": "CoreLink",
+  "is_available": true
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf9e94e1f5bc42df9ed"
+  },
+  "product_id": "P020",
+  "name": "USB-C Hub",
+  "category": "Accessories",
+  "unit_price_inr": 1799,
+  "stock_quantity": 12,
+  "brand": "TechNova",
+  "is_available": true
+}]

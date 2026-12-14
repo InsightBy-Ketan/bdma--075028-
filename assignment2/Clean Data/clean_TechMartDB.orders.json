@@ -1,0 +1,2469 @@
+[{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df974"
+  },
+  "order_id": "O0001",
+  "customer_id": "C001",
+  "order_date": "2025-07-01",
+  "items": [
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 2,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 145800,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df976"
+  },
+  "order_id": "O0003",
+  "customer_id": "C015",
+  "order_date": "2025-08-15",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 2,
+      "unit_price_inr": 24999
+    }
+  ],
+  "total_amount_inr": 81393,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df977"
+  },
+  "order_id": "O0004",
+  "customer_id": "C022",
+  "order_date": "2025-07-10",
+  "items": [
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 2,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 145800,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df978"
+  },
+  "order_id": "O0005",
+  "customer_id": "C029",
+  "order_date": "2025-07-13",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 2,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 185899,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df979"
+  },
+  "order_id": "O0006",
+  "customer_id": "C007",
+  "order_date": "2025-07-16",
+  "items": [
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 3,
+      "unit_price_inr": 3499
+    },
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 1,
+      "unit_price_inr": 11999
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 2,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 140296,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df97a"
+  },
+  "order_id": "O0007",
+  "customer_id": "C014",
+  "order_date": "2025-07-19",
+  "items": [
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 2,
+      "unit_price_inr": 68500
+    }
+  ],
+  "total_amount_inr": 137000,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df97b"
+  },
+  "order_id": "O0008",
+  "customer_id": "C021",
+  "order_date": "2025-07-22",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 2,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 3,
+      "unit_price_inr": 54999
+    }
+  ],
+  "total_amount_inr": 349997,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df97c"
+  },
+  "order_id": "O0009",
+  "customer_id": "C028",
+  "order_date": "2025-07-25",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 1,
+      "unit_price_inr": 42999
+    },
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 1,
+      "unit_price_inr": 68500
+    }
+  ],
+  "total_amount_inr": 137497,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df97d"
+  },
+  "order_id": "O0010",
+  "customer_id": "C005",
+  "order_date": "2025-07-28",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 3,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 2697,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df97e"
+  },
+  "order_id": "O0011",
+  "customer_id": "C013",
+  "order_date": "2025-07-31",
+  "items": [
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 3,
+      "unit_price_inr": 54999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 165896,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df97f"
+  },
+  "order_id": "O0012",
+  "customer_id": "C020",
+  "order_date": "2025-08-03",
+  "items": [
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 1,
+      "unit_price_inr": 11999
+    },
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 2,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 41995,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df980"
+  },
+  "order_id": "O0013",
+  "customer_id": "C027",
+  "order_date": "2025-08-06",
+  "items": [
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 1,
+      "unit_price_inr": 3499
+    }
+  ],
+  "total_amount_inr": 3499,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df981"
+  },
+  "order_id": "O0014",
+  "customer_id": "C004",
+  "order_date": "2025-08-09",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 3,
+      "unit_price_inr": 68500
+    }
+  ],
+  "total_amount_inr": 213498,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df982"
+  },
+  "order_id": "O0015",
+  "customer_id": "C011",
+  "order_date": "2025-08-12",
+  "items": [
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 3,
+      "unit_price_inr": 18999
+    },
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 1,
+      "unit_price_inr": 11999
+    },
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 1,
+      "unit_price_inr": 7999
+    }
+  ],
+  "total_amount_inr": 76995,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df983"
+  },
+  "order_id": "O0016",
+  "customer_id": "C019",
+  "order_date": "2025-08-15",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 1,
+      "unit_price_inr": 3999
+    }
+  ],
+  "total_amount_inr": 3999,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df984"
+  },
+  "order_id": "O0017",
+  "customer_id": "C026",
+  "order_date": "2025-08-18",
+  "items": [
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 1,
+      "unit_price_inr": 24999
+    },
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 3,
+      "unit_price_inr": 54999
+    }
+  ],
+  "total_amount_inr": 189996,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df985"
+  },
+  "order_id": "O0018",
+  "customer_id": "C003",
+  "order_date": "2025-08-21",
+  "items": [
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 1,
+      "unit_price_inr": 7999
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 1,
+      "unit_price_inr": 72900
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 358399,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df986"
+  },
+  "order_id": "O0019",
+  "customer_id": "C010",
+  "order_date": "2025-08-24",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 1,
+      "unit_price_inr": 4999
+    }
+  ],
+  "total_amount_inr": 4999,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df987"
+  },
+  "order_id": "O0020",
+  "customer_id": "C017",
+  "order_date": "2025-08-27",
+  "items": [
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 3,
+      "unit_price_inr": 72900
+    },
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 1,
+      "unit_price_inr": 2999
+    }
+  ],
+  "total_amount_inr": 221699,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df988"
+  },
+  "order_id": "O0021",
+  "customer_id": "C025",
+  "order_date": "2025-08-30",
+  "items": [
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 2,
+      "unit_price_inr": 2999
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 3,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 2,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 135795,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df989"
+  },
+  "order_id": "O0022",
+  "customer_id": "C002",
+  "order_date": "2025-09-02",
+  "items": [
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 3,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 5997,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df98a"
+  },
+  "order_id": "O0023",
+  "customer_id": "C009",
+  "order_date": "2025-09-05",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 3,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 219599,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df98b"
+  },
+  "order_id": "O0024",
+  "customer_id": "C016",
+  "order_date": "2025-09-08",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 3,
+      "unit_price_inr": 4999
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 294295,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df98c"
+  },
+  "order_id": "O0025",
+  "customer_id": "C023",
+  "order_date": "2025-09-11",
+  "items": [
+    {
+      "product_id": "P010",
+      "product_name": "Bluetooth Earbuds",
+      "quantity": 1,
+      "unit_price_inr": 2499
+    }
+  ],
+  "total_amount_inr": 2499,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df98d"
+  },
+  "order_id": "O0026",
+  "customer_id": "C001",
+  "order_date": "2025-09-14",
+  "items": [
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 2,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 1,
+      "unit_price_inr": 2999
+    }
+  ],
+  "total_amount_inr": 6597,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df98e"
+  },
+  "order_id": "O0027",
+  "customer_id": "C008",
+  "order_date": "2025-09-17",
+  "items": [
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 3,
+      "unit_price_inr": 3499
+    },
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 1,
+      "unit_price_inr": 54999
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 342996,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df98f"
+  },
+  "order_id": "O0028",
+  "customer_id": "C015",
+  "order_date": "2025-09-20",
+  "items": [
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 3,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 176700,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df990"
+  },
+  "order_id": "O0029",
+  "customer_id": "C022",
+  "order_date": "2025-09-23",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 1,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P010",
+      "product_name": "Bluetooth Earbuds",
+      "quantity": 2,
+      "unit_price_inr": 2499
+    }
+  ],
+  "total_amount_inr": 17997,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df991"
+  },
+  "order_id": "O0030",
+  "customer_id": "C029",
+  "order_date": "2025-09-26",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 1,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 376398,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df992"
+  },
+  "order_id": "O0031",
+  "customer_id": "C007",
+  "order_date": "2025-09-29",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 1,
+      "unit_price_inr": 4999
+    }
+  ],
+  "total_amount_inr": 4999,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df993"
+  },
+  "order_id": "O0032",
+  "customer_id": "C014",
+  "order_date": "2025-10-02",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 1,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 9997,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df994"
+  },
+  "order_id": "O0033",
+  "customer_id": "C021",
+  "order_date": "2025-10-05",
+  "items": [
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 2,
+      "unit_price_inr": 2999
+    },
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 3,
+      "unit_price_inr": 18999
+    },
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    }
+  ],
+  "total_amount_inr": 68392,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df995"
+  },
+  "order_id": "O0034",
+  "customer_id": "C028",
+  "order_date": "2025-10-08",
+  "items": [
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 3,
+      "unit_price_inr": 2999
+    }
+  ],
+  "total_amount_inr": 8997,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df996"
+  },
+  "order_id": "O0035",
+  "customer_id": "C005",
+  "order_date": "2025-10-11",
+  "items": [
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 3,
+      "unit_price_inr": 54999
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    }
+  ],
+  "total_amount_inr": 172995,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df997"
+  },
+  "order_id": "O0036",
+  "customer_id": "C013",
+  "order_date": "2025-10-14",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 3,
+      "unit_price_inr": 18999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 336295,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df998"
+  },
+  "order_id": "O0037",
+  "customer_id": "C020",
+  "order_date": "2025-10-17",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 3,
+      "unit_price_inr": 12999
+    }
+  ],
+  "total_amount_inr": 38997,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df999"
+  },
+  "order_id": "O0038",
+  "customer_id": "C027",
+  "order_date": "2025-10-20",
+  "items": [
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 2,
+      "unit_price_inr": 18999
+    },
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 1,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 39997,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df99a"
+  },
+  "order_id": "O0039",
+  "customer_id": "C004",
+  "order_date": "2025-10-23",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 3,
+      "unit_price_inr": 4999
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 3,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 28792,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df99b"
+  },
+  "order_id": "O0040",
+  "customer_id": "C011",
+  "order_date": "2025-10-26",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 3,
+      "unit_price_inr": 12999
+    }
+  ],
+  "total_amount_inr": 38997,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df99c"
+  },
+  "order_id": "O0041",
+  "customer_id": "C019",
+  "order_date": "2025-10-29",
+  "items": [
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 3,
+      "unit_price_inr": 7999
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 1,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 82897,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df99d"
+  },
+  "order_id": "O0042",
+  "customer_id": "C026",
+  "order_date": "2025-11-01",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 2,
+      "unit_price_inr": 58900
+    },
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 1,
+      "unit_price_inr": 7999
+    }
+  ],
+  "total_amount_inr": 151797,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df99e"
+  },
+  "order_id": "O0043",
+  "customer_id": "C003",
+  "order_date": "2025-11-04",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 1,
+      "unit_price_inr": 4999
+    }
+  ],
+  "total_amount_inr": 4999,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df99f"
+  },
+  "order_id": "O0044",
+  "customer_id": "C010",
+  "order_date": "2025-11-07",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 2,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 192998,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a0"
+  },
+  "order_id": "O0045",
+  "customer_id": "C017",
+  "order_date": "2025-11-10",
+  "items": [
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 1,
+      "unit_price_inr": 54999
+    },
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 3,
+      "unit_price_inr": 3499
+    },
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 1,
+      "unit_price_inr": 7999
+    }
+  ],
+  "total_amount_inr": 73495,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a1"
+  },
+  "order_id": "O0046",
+  "customer_id": "C025",
+  "order_date": "2025-11-13",
+  "items": [
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 2,
+      "unit_price_inr": 54999
+    }
+  ],
+  "total_amount_inr": 109998,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a2"
+  },
+  "order_id": "O0047",
+  "customer_id": "C002",
+  "order_date": "2025-11-16",
+  "items": [
+    {
+      "product_id": "P016",
+      "product_name": "Tablet 10",
+      "quantity": 2,
+      "unit_price_inr": 22999
+    },
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 2,
+      "unit_price_inr": 4999
+    }
+  ],
+  "total_amount_inr": 55996,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a3"
+  },
+  "order_id": "O0048",
+  "customer_id": "C009",
+  "order_date": "2025-11-19",
+  "items": [
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 2,
+      "unit_price_inr": 1999
+    },
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 2,
+      "unit_price_inr": 24999
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 3,
+      "unit_price_inr": 3999
+    }
+  ],
+  "total_amount_inr": 65993,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a4"
+  },
+  "order_id": "O0049",
+  "customer_id": "C016",
+  "order_date": "2025-11-22",
+  "items": [
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 3,
+      "unit_price_inr": 24999
+    }
+  ],
+  "total_amount_inr": 74997,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a5"
+  },
+  "order_id": "O0050",
+  "customer_id": "C023",
+  "order_date": "2025-11-25",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 1,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 13898,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a6"
+  },
+  "order_id": "O0051",
+  "customer_id": "C001",
+  "order_date": "2025-11-28",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 3,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 1,
+      "unit_price_inr": 11999
+    }
+  ],
+  "total_amount_inr": 25794,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a7"
+  },
+  "order_id": "O0052",
+  "customer_id": "C008",
+  "order_date": "2025-12-01",
+  "items": [
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 1,
+      "unit_price_inr": 3499
+    }
+  ],
+  "total_amount_inr": 3499,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a8"
+  },
+  "order_id": "O0053",
+  "customer_id": "C015",
+  "order_date": "2025-12-04",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 2,
+      "unit_price_inr": 4999
+    },
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 1,
+      "unit_price_inr": 2999
+    }
+  ],
+  "total_amount_inr": 12997,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9a9"
+  },
+  "order_id": "O0054",
+  "customer_id": "C022",
+  "order_date": "2025-12-07",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 2,
+      "unit_price_inr": 24999
+    },
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 1,
+      "unit_price_inr": 42999
+    }
+  ],
+  "total_amount_inr": 118995,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9aa"
+  },
+  "order_id": "O0055",
+  "customer_id": "C029",
+  "order_date": "2025-12-10",
+  "items": [
+    {
+      "product_id": "P016",
+      "product_name": "Tablet 10",
+      "quantity": 1,
+      "unit_price_inr": 22999
+    }
+  ],
+  "total_amount_inr": 22999,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ab"
+  },
+  "order_id": "O0056",
+  "customer_id": "C007",
+  "order_date": "2025-12-13",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 2,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 1,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 243900,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ac"
+  },
+  "order_id": "O0057",
+  "customer_id": "C014",
+  "order_date": "2025-12-16",
+  "items": [
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 1,
+      "unit_price_inr": 72900
+    },
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 2,
+      "unit_price_inr": 24999
+    },
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 3,
+      "unit_price_inr": 18999
+    }
+  ],
+  "total_amount_inr": 179895,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ad"
+  },
+  "order_id": "O0058",
+  "customer_id": "C021",
+  "order_date": "2025-12-19",
+  "items": [
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 2,
+      "unit_price_inr": 11999
+    }
+  ],
+  "total_amount_inr": 23998,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ae"
+  },
+  "order_id": "O0059",
+  "customer_id": "C028",
+  "order_date": "2025-12-22",
+  "items": [
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 2,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 2,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 188598,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9af"
+  },
+  "order_id": "O0060",
+  "customer_id": "C005",
+  "order_date": "2025-12-25",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 3,
+      "unit_price_inr": 4999
+    },
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 2,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 24392,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b0"
+  },
+  "order_id": "O0061",
+  "customer_id": "C013",
+  "order_date": "2025-07-01",
+  "items": [
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 2,
+      "unit_price_inr": 42999
+    }
+  ],
+  "total_amount_inr": 85998,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b1"
+  },
+  "order_id": "O0062",
+  "customer_id": "C020",
+  "order_date": "2025-07-04",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 8897,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b2"
+  },
+  "order_id": "O0063",
+  "customer_id": "C027",
+  "order_date": "2025-07-07",
+  "items": [
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 1,
+      "unit_price_inr": 68500
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 1,
+      "unit_price_inr": 72900
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 143198,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b3"
+  },
+  "order_id": "O0064",
+  "customer_id": "C004",
+  "order_date": "2025-07-10",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 1,
+      "unit_price_inr": 3999
+    }
+  ],
+  "total_amount_inr": 3999,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b4"
+  },
+  "order_id": "O0065",
+  "customer_id": "C011",
+  "order_date": "2025-07-13",
+  "items": [
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 3,
+      "unit_price_inr": 7999
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 3,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 242697,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b5"
+  },
+  "order_id": "O0066",
+  "customer_id": "C019",
+  "order_date": "2025-07-16",
+  "items": [
+    {
+      "product_id": "P010",
+      "product_name": "Bluetooth Earbuds",
+      "quantity": 3,
+      "unit_price_inr": 2499
+    },
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 1,
+      "unit_price_inr": 11999
+    },
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 3,
+      "unit_price_inr": 18999
+    }
+  ],
+  "total_amount_inr": 76493,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b6"
+  },
+  "order_id": "O0067",
+  "customer_id": "C026",
+  "order_date": "2025-07-19",
+  "items": [
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 3,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 5997,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b7"
+  },
+  "order_id": "O0068",
+  "customer_id": "C003",
+  "order_date": "2025-07-22",
+  "items": [
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 3,
+      "unit_price_inr": 68500
+    },
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    }
+  ],
+  "total_amount_inr": 213498,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b8"
+  },
+  "order_id": "O0069",
+  "customer_id": "C010",
+  "order_date": "2025-07-25",
+  "items": [
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 1,
+      "unit_price_inr": 42999
+    },
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 3,
+      "unit_price_inr": 18999
+    },
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    }
+  ],
+  "total_amount_inr": 105393,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9b9"
+  },
+  "order_id": "O0070",
+  "customer_id": "C017",
+  "order_date": "2025-07-28",
+  "items": [
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 2,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 145800,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ba"
+  },
+  "order_id": "O0071",
+  "customer_id": "C025",
+  "order_date": "2025-07-31",
+  "items": [
+    {
+      "product_id": "P010",
+      "product_name": "Bluetooth Earbuds",
+      "quantity": 2,
+      "unit_price_inr": 2499
+    },
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 3,
+      "unit_price_inr": 42999
+    }
+  ],
+  "total_amount_inr": 133995,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9bb"
+  },
+  "order_id": "O0072",
+  "customer_id": "C002",
+  "order_date": "2025-08-03",
+  "items": [
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 1,
+      "unit_price_inr": 54999
+    },
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 2,
+      "unit_price_inr": 24999
+    }
+  ],
+  "total_amount_inr": 110394,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9bc"
+  },
+  "order_id": "O0073",
+  "customer_id": "C009",
+  "order_date": "2025-08-06",
+  "items": [
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 3,
+      "unit_price_inr": 2999
+    }
+  ],
+  "total_amount_inr": 8997,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9bd"
+  },
+  "order_id": "O0074",
+  "customer_id": "C016",
+  "order_date": "2025-08-09",
+  "items": [
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 2,
+      "unit_price_inr": 18999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 38897,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9be"
+  },
+  "order_id": "O0075",
+  "customer_id": "C023",
+  "order_date": "2025-08-12",
+  "items": [
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 1,
+      "unit_price_inr": 42999
+    },
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 1,
+      "unit_price_inr": 68500
+    },
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 1,
+      "unit_price_inr": 7999
+    }
+  ],
+  "total_amount_inr": 119498,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9bf"
+  },
+  "order_id": "O0076",
+  "customer_id": "C001",
+  "order_date": "2025-08-15",
+  "items": [
+    {
+      "product_id": "P016",
+      "product_name": "Tablet 10",
+      "quantity": 1,
+      "unit_price_inr": 22999
+    }
+  ],
+  "total_amount_inr": 22999,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c0"
+  },
+  "order_id": "O0077",
+  "customer_id": "C008",
+  "order_date": "2025-08-18",
+  "items": [
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 3,
+      "unit_price_inr": 68500
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 3,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 424200,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c1"
+  },
+  "order_id": "O0078",
+  "customer_id": "C015",
+  "order_date": "2025-08-21",
+  "items": [
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 2,
+      "unit_price_inr": 2999
+    },
+    {
+      "product_id": "P010",
+      "product_name": "Bluetooth Earbuds",
+      "quantity": 3,
+      "unit_price_inr": 2499
+    },
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    }
+  ],
+  "total_amount_inr": 39493,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c2"
+  },
+  "order_id": "O0079",
+  "customer_id": "C022",
+  "order_date": "2025-08-24",
+  "items": [
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 3,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 176700,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c3"
+  },
+  "order_id": "O0080",
+  "customer_id": "C029",
+  "order_date": "2025-08-27",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 1,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 2,
+      "unit_price_inr": 3499
+    }
+  ],
+  "total_amount_inr": 19997,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c4"
+  },
+  "order_id": "O0081",
+  "customer_id": "C007",
+  "order_date": "2025-08-30",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P016",
+      "product_name": "Tablet 10",
+      "quantity": 3,
+      "unit_price_inr": 22999
+    }
+  ],
+  "total_amount_inr": 351894,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c5"
+  },
+  "order_id": "O0082",
+  "customer_id": "C014",
+  "order_date": "2025-09-02",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 1,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 92500,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c6"
+  },
+  "order_id": "O0083",
+  "customer_id": "C021",
+  "order_date": "2025-09-05",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 1,
+      "unit_price_inr": 899
+    },
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 1,
+      "unit_price_inr": 24999
+    }
+  ],
+  "total_amount_inr": 25898,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c7"
+  },
+  "order_id": "O0084",
+  "customer_id": "C028",
+  "order_date": "2025-09-08",
+  "items": [
+    {
+      "product_id": "P005",
+      "product_name": "Smartphone A",
+      "quantity": 2,
+      "unit_price_inr": 24999
+    },
+    {
+      "product_id": "P016",
+      "product_name": "Tablet 10",
+      "quantity": 3,
+      "unit_price_inr": 22999
+    },
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 120793,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c8"
+  },
+  "order_id": "O0085",
+  "customer_id": "C005",
+  "order_date": "2025-09-11",
+  "items": [
+    {
+      "product_id": "P006",
+      "product_name": "Smartphone B",
+      "quantity": 1,
+      "unit_price_inr": 18999
+    }
+  ],
+  "total_amount_inr": 18999,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9c9"
+  },
+  "order_id": "O0086",
+  "customer_id": "C013",
+  "order_date": "2025-09-14",
+  "items": [
+    {
+      "product_id": "P009",
+      "product_name": "Wireless Headphones",
+      "quantity": 2,
+      "unit_price_inr": 3999
+    },
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 3,
+      "unit_price_inr": 42999
+    }
+  ],
+  "total_amount_inr": 136995,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ca"
+  },
+  "order_id": "O0087",
+  "customer_id": "C020",
+  "order_date": "2025-09-17",
+  "items": [
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P014",
+      "product_name": "Smartwatch Pro",
+      "quantity": 1,
+      "unit_price_inr": 11999
+    },
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 1,
+      "unit_price_inr": 54999
+    }
+  ],
+  "total_amount_inr": 72395,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9cb"
+  },
+  "order_id": "O0088",
+  "customer_id": "C027",
+  "order_date": "2025-09-20",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 3,
+      "unit_price_inr": 899
+    }
+  ],
+  "total_amount_inr": 2697,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9cc"
+  },
+  "order_id": "O0089",
+  "customer_id": "C004",
+  "order_date": "2025-09-23",
+  "items": [
+    {
+      "product_id": "P007",
+      "product_name": "Smartphone Pro",
+      "quantity": 3,
+      "unit_price_inr": 54999
+    },
+    {
+      "product_id": "P010",
+      "product_name": "Bluetooth Earbuds",
+      "quantity": 2,
+      "unit_price_inr": 2499
+    }
+  ],
+  "total_amount_inr": 169995,
+  "order_status": "Delivered",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9cd"
+  },
+  "order_id": "O0090",
+  "customer_id": "C011",
+  "order_date": "2025-09-26",
+  "items": [
+    {
+      "product_id": "P013",
+      "product_name": "Smartwatch Fit",
+      "quantity": 3,
+      "unit_price_inr": 4999
+    },
+    {
+      "product_id": "P012",
+      "product_name": "Bluetooth Speaker",
+      "quantity": 2,
+      "unit_price_inr": 2999
+    },
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 2,
+      "unit_price_inr": 1999
+    }
+  ],
+  "total_amount_inr": 24993,
+  "order_status": "Shipped",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9ce"
+  },
+  "order_id": "O0091",
+  "customer_id": "C019",
+  "order_date": "2025-09-29",
+  "items": [
+    {
+      "product_id": "P017",
+      "product_name": "Tablet Pro 12",
+      "quantity": 2,
+      "unit_price_inr": 42999
+    }
+  ],
+  "total_amount_inr": 85998,
+  "order_status": "Processing",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9cf"
+  },
+  "order_id": "O0092",
+  "customer_id": "C026",
+  "order_date": "2025-10-02",
+  "items": [
+    {
+      "product_id": "P015",
+      "product_name": "Fitness Band",
+      "quantity": 1,
+      "unit_price_inr": 1999
+    },
+    {
+      "product_id": "P004",
+      "product_name": "Business Laptop 15",
+      "quantity": 3,
+      "unit_price_inr": 72900
+    }
+  ],
+  "total_amount_inr": 220699,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d0"
+  },
+  "order_id": "O0093",
+  "customer_id": "C003",
+  "order_date": "2025-10-05",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P020",
+      "product_name": "USB-C Hub",
+      "quantity": 3,
+      "unit_price_inr": 1799
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    }
+  ],
+  "total_amount_inr": 308895,
+  "order_status": "Delivered",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d1"
+  },
+  "order_id": "O0094",
+  "customer_id": "C010",
+  "order_date": "2025-10-08",
+  "items": [
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 2,
+      "unit_price_inr": 7999
+    }
+  ],
+  "total_amount_inr": 15998,
+  "order_status": "Shipped",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d2"
+  },
+  "order_id": "O0095",
+  "customer_id": "C017",
+  "order_date": "2025-10-11",
+  "items": [
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 3,
+      "unit_price_inr": 68500
+    },
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 2,
+      "unit_price_inr": 3499
+    }
+  ],
+  "total_amount_inr": 212498,
+  "order_status": "Processing",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d3"
+  },
+  "order_id": "O0096",
+  "customer_id": "C025",
+  "order_date": "2025-10-14",
+  "items": [
+    {
+      "product_id": "P018",
+      "product_name": "Wireless Mouse",
+      "quantity": 2,
+      "unit_price_inr": 899
+    },
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P019",
+      "product_name": "Mechanical Keyboard",
+      "quantity": 3,
+      "unit_price_inr": 3499
+    }
+  ],
+  "total_amount_inr": 38293,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d4"
+  },
+  "order_id": "O0097",
+  "customer_id": "C002",
+  "order_date": "2025-10-17",
+  "items": [
+    {
+      "product_id": "P001",
+      "product_name": "Laptop Pro 14",
+      "quantity": 2,
+      "unit_price_inr": 68500
+    }
+  ],
+  "total_amount_inr": 137000,
+  "order_status": "Delivered",
+  "payment_status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d5"
+  },
+  "order_id": "O0098",
+  "customer_id": "C009",
+  "order_date": "2025-10-20",
+  "items": [
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 2,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 1,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 243900,
+  "order_status": "Shipped",
+  "payment_status": "Pending"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d6"
+  },
+  "order_id": "O0099",
+  "customer_id": "C016",
+  "order_date": "2025-10-23",
+  "items": [
+    {
+      "product_id": "P008",
+      "product_name": "Smartphone Lite",
+      "quantity": 2,
+      "unit_price_inr": 12999
+    },
+    {
+      "product_id": "P003",
+      "product_name": "Gaming Laptop X",
+      "quantity": 3,
+      "unit_price_inr": 92500
+    },
+    {
+      "product_id": "P002",
+      "product_name": "Laptop Air 13",
+      "quantity": 2,
+      "unit_price_inr": 58900
+    }
+  ],
+  "total_amount_inr": 421298,
+  "order_status": "Processing",
+  "payment_status": "Refunded"
+},
+{
+  "_id": {
+    "$oid": "6b1d4bf1e94e1f5bc42df9d7"
+  },
+  "order_id": "O0100",
+  "customer_id": "C023",
+  "order_date": "2025-10-26",
+  "items": [
+    {
+      "product_id": "P011",
+      "product_name": "Studio Headphones",
+      "quantity": 2,
+      "unit_price_inr": 7999
+    }
+  ],
+  "total_amount_inr": 15998,
+  "order_status": "Cancelled",
+  "payment_status": "Refunded"
+}]
