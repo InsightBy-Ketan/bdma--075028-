@@ -1,0 +1,343 @@
+// ASSIGNMENT 1 — TECHMART ELECTRONICS RETAIL DATABASE
+// Database: TechMartDB
+// Collections: customers, products, orders
+// Raw collections (for cleaning checks): raw_customers, raw_products, raw_orders
+// All data is synthetic. Currency: INR.
+// Run in mongosh after selecting TechMartDB with: use("TechMartDB")
+// In MongoDB Compass, use the filter objects in Documents and pipeline arrays in Aggregations.
+
+const dbName = "TechMartDB";
+
+// ============================================================
+// A. BASIC QUERIES — CLEAN COLLECTIONS
+// ============================================================
+
+// A1. Find all customers from Delhi
+db.customers.find({ city: "Delhi" });
+
+// A2. Show only customer name, city and email
+db.customers.find(
+  {},
+  { name: 1, city: 1, email: 1, _id: 0 }
+);
+
+// A3. Customers from newest to oldest
+db.customers.find({}).sort({ created_at: -1 });
+
+// A4. Count all customers
+db.customers.countDocuments({});
+
+// A5. Products priced above INR 20,000
+db.products.find({ unit_price_inr: { $gt: 20000 } });
+
+// A6. Show product name, category and price
+db.products.find(
+  {},
+  { name: 1, category: 1, unit_price_inr: 1, _id: 0 }
+);
+
+// A7. Five most expensive products
+db.products.find({}).sort({ unit_price_inr: -1 }).limit(5);
+
+// A8. Find delivered orders
+db.orders.find({ order_status: "Delivered" });
+
+// A9. Orders above INR 50,000
+db.orders.find({ total_amount_inr: { $gt: 50000 } });
+
+// A10. Show order details, highest value first
+db.orders.find(
+  {},
+  { order_id: 1, customer_id: 1, order_date: 1, total_amount_inr: 1, order_status: 1, _id: 0 }
+).sort({ total_amount_inr: -1 });
+
+// ============================================================
+// B. BUSINESS ANALYSIS — AGGREGATION QUERIES
+// ============================================================
+
+// B1. Number of products in each category
+db.products.aggregate([
+  { $group: { _id: "$category", product_count: { $sum: 1 } } },
+  { $sort: { product_count: -1 } }
+]);
+
+// B2. Average product price in each category
+db.products.aggregate([
+  { $group: { _id: "$category", average_price_inr: { $avg: "$unit_price_inr" } } },
+  { $sort: { average_price_inr: -1 } }
+]);
+
+// B3. Category with the highest number of products
+db.products.aggregate([
+  { $group: { _id: "$category", product_count: { $sum: 1 } } },
+  { $sort: { product_count: -1 } },
+  { $limit: 1 }
+]);
+
+// B4. Number of orders by order status
+db.orders.aggregate([
+  { $group: { _id: "$order_status", order_count: { $sum: 1 } } },
+  { $sort: { order_count: -1 } }
+]);
+
+// B5. Total recorded order value (not necessarily collected revenue)
+db.orders.aggregate([
+  { $group: { _id: null, total_order_value_inr: { $sum: "$total_amount_inr" } } }
+]);
+
+// B6. Average order value
+db.orders.aggregate([
+  { $group: { _id: null, average_order_value_inr: { $avg: "$total_amount_inr" } } }
+]);
+
+// B7. Five highest-value orders
+db.orders.aggregate([
+  { $sort: { total_amount_inr: -1 } },
+  { $limit: 5 },
+  { $project: { _id: 0, order_id: 1, customer_id: 1, total_amount_inr: 1, order_status: 1 } }
+]);
+
+// B8. Number of orders placed in each city
+db.orders.aggregate([
+  { $lookup: {
+      from: "customers",
+      localField: "customer_id",
+      foreignField: "customer_id",
+      as: "customer"
+  }},
+  { $unwind: "$customer" },
+  { $group: { _id: "$customer.city", order_count: { $sum: 1 } } },
+  { $sort: { order_count: -1 } }
+]);
+
+// ============================================================
+// C. DATA QUALITY CHECKS — RUN ON RAW COLLECTIONS
+// These identify problems before/while cleaning.
+// ============================================================
+
+// C1. Find duplicate customer IDs
+db.raw_customers.aggregate([
+  { $group: { _id: "$customer_id", count: { $sum: 1 }, records: { $push: "$$ROOT" } } },
+  { $match: { count: { $gt: 1 } } }
+]);
+
+// C2. Find duplicate product IDs
+db.raw_products.aggregate([
+  { $group: { _id: "$product_id", count: { $sum: 1 } } },
+  { $match: { count: { $gt: 1 } } }
+]);
+
+// C3. Find duplicate order IDs
+db.raw_orders.aggregate([
+  { $group: { _id: "$order_id", count: { $sum: 1 }, records: { $push: "$$ROOT" } } },
+  { $match: { count: { $gt: 1 } } }
+]);
+
+// C4. Find products with negative stock
+db.raw_products.find({ stock_quantity: { $lt: 0 } });
+
+// C5. Find products with zero or negative prices
+db.raw_products.find({ unit_price_inr: { $lte: 0 } });
+
+// C6. Find orders with a missing or empty customer_id
+db.raw_orders.find({
+  $or: [
+    { customer_id: { $exists: false } },
+    { customer_id: null },
+    { customer_id: "" }
+  ]
+});
+
+// C7. Find orders whose customer_id does not exist in raw_customers
+db.raw_orders.aggregate([
+  { $lookup: {
+      from: "raw_customers",
+      localField: "customer_id",
+      foreignField: "customer_id",
+      as: "customer_match"
+  }},
+  { $match: { customer_match: { $eq: [] } } },
+  { $project: { _id: 0, order_id: 1, customer_id: 1 } }
+]);
+
+// C8. Find order items whose product_id does not exist in raw_products
+db.raw_orders.aggregate([
+  { $unwind: "$items" },
+  { $lookup: {
+      from: "raw_products",
+      localField: "items.product_id",
+      foreignField: "product_id",
+      as: "product_match"
+  }},
+  { $match: { product_match: { $eq: [] } } },
+  { $project: { _id: 0, order_id: 1, missing_product_id: "$items.product_id" } }
+]);
+
+// C9. Find category values with whitespace/case variants
+db.raw_products.aggregate([
+  { $group: { _id: "$category", product_count: { $sum: 1 } } },
+  { $sort: { _id: 1 } }
+]);
+
+// C10. Validate whether each order total equals sum(quantity * unit_price_inr)
+db.raw_orders.aggregate([
+  { $project: {
+      order_id: 1,
+      recorded_total: "$total_amount_inr",
+      calculated_total: {
+        $sum: {
+          $map: {
+            input: "$items",
+            as: "item",
+            in: { $multiply: ["$$item.quantity", "$$item.unit_price_inr"] }
+          }
+        }
+      }
+  }},
+  { $match: { $expr: { $ne: ["$recorded_total", "$calculated_total"] } } }
+]);
+
+// ============================================================
+// D. VALIDATION CHECKS — RUN AGAINST CLEAN COLLECTIONS
+// An empty result for the error checks is the expected outcome.
+// ============================================================
+
+// D1. Check duplicate customer IDs after cleaning
+db.customers.aggregate([
+  { $group: { _id: "$customer_id", count: { $sum: 1 } } },
+  { $match: { count: { $gt: 1 } } }
+]);
+
+// D2. Check duplicate product IDs after cleaning
+db.products.aggregate([
+  { $group: { _id: "$product_id", count: { $sum: 1 } } },
+  { $match: { count: { $gt: 1 } } }
+]);
+
+// D3. Check duplicate order IDs after cleaning
+db.orders.aggregate([
+  { $group: { _id: "$order_id", count: { $sum: 1 } } },
+  { $match: { count: { $gt: 1 } } }
+]);
+
+// D4. Check for negative stock after cleaning
+db.products.find({ stock_quantity: { $lt: 0 } });
+
+// D5. Check for invalid customer references after cleaning
+db.orders.aggregate([
+  { $lookup: {
+      from: "customers",
+      localField: "customer_id",
+      foreignField: "customer_id",
+      as: "customer_match"
+  }},
+  { $match: { customer_match: { $eq: [] } } },
+  { $project: { _id: 0, order_id: 1, customer_id: 1 } }
+]);
+
+// ============================================================
+// E. RELATIONSHIP QUERIES
+// ============================================================
+
+// E1. Show orders with customer names and cities
+db.orders.aggregate([
+  { $lookup: {
+      from: "customers",
+      localField: "customer_id",
+      foreignField: "customer_id",
+      as: "customer_details"
+  }},
+  { $unwind: "$customer_details" },
+  { $project: {
+      _id: 0,
+      order_id: 1,
+      order_date: 1,
+      total_amount_inr: 1,
+      customer_name: "$customer_details.name",
+      customer_city: "$customer_details.city"
+  }}
+]);
+
+// E2. Show product details for every item inside each order
+db.orders.aggregate([
+  { $unwind: "$items" },
+  { $lookup: {
+      from: "products",
+      localField: "items.product_id",
+      foreignField: "product_id",
+      as: "product_details"
+  }},
+  { $unwind: "$product_details" },
+  { $project: {
+      _id: 0,
+      order_id: 1,
+      product_id: "$items.product_id",
+      ordered_product: "$items.product_name",
+      catalogue_product: "$product_details.name",
+      quantity: "$items.quantity",
+      line_value_inr: { $multiply: ["$items.quantity", "$items.unit_price_inr"] }
+  }}
+]);
+
+// E3. Revenue by product category (based on order item values)
+db.orders.aggregate([
+  { $unwind: "$items" },
+  { $lookup: {
+      from: "products",
+      localField: "items.product_id",
+      foreignField: "product_id",
+      as: "product_details"
+  }},
+  { $unwind: "$product_details" },
+  { $group: {
+      _id: "$product_details.category",
+      revenue_inr: {
+        $sum: { $multiply: ["$items.quantity", "$items.unit_price_inr"] }
+      }
+  }},
+  { $sort: { revenue_inr: -1 } }
+]);
+
+// E4. Total amount spent by each customer
+db.orders.aggregate([
+  { $group: {
+      _id: "$customer_id",
+      total_spent_inr: { $sum: "$total_amount_inr" },
+      number_of_orders: { $sum: 1 }
+  }},
+  { $sort: { total_spent_inr: -1 } }
+]);
+
+// E5. Number of orders per customer, including customer name
+db.orders.aggregate([
+  { $group: {
+      _id: "$customer_id",
+      number_of_orders: { $sum: 1 },
+      total_spent_inr: { $sum: "$total_amount_inr" }
+  }},
+  { $lookup: {
+      from: "customers",
+      localField: "_id",
+      foreignField: "customer_id",
+      as: "customer"
+  }},
+  { $unwind: "$customer" },
+  { $project: {
+      _id: 0,
+      customer_id: "$_id",
+      customer_name: "$customer.name",
+      city: "$customer.city",
+      number_of_orders: 1,
+      total_spent_inr: 1
+  }},
+  { $sort: { number_of_orders: -1 } }
+]);
+
+// ============================================================
+// F. COLLECTION COUNTS — RECONCILIATION
+// Expected clean counts: customers 30, products 20, orders 99.
+// ============================================================
+
+print("Clean customers:", db.customers.countDocuments({}));
+print("Clean products:", db.products.countDocuments({}));
+print("Clean orders:", db.orders.countDocuments({}));
