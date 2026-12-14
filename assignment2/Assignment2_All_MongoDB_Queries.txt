@@ -1,0 +1,282 @@
+// ASSIGNMENT 2 — OLIST BRAZILIAN E-COMMERCE DATASET
+// Database: Olist_Ecommerce_Assignment
+// Clean collections used: orders_clean, customers_clean, payments_clean
+// Run in mongosh after selecting Olist_Ecommerce_Assignment.
+// IMPORTANT: date pipelines require BSON Date fields in orders_clean.
+// Currency: Brazilian reais (BRL / R$).
+// Performance note: payment queries avoid $lookup to reduce timeout risk.
+
+use("Olist_Ecommerce_Assignment");
+
+// ============================================================
+// A. DELIVERY PERFORMANCE — OPERATIONS MANAGER
+// Eligible population: delivered orders with actual and estimated delivery dates.
+// Late = actual customer delivery date is later than estimated date.
+// ============================================================
+
+// A1. Overall on-time and late delivery performance
+db.orders_clean.aggregate([
+  { $match: {
+      order_status: "delivered",
+      order_delivered_customer_date: { $type: "date" },
+      order_estimated_delivery_date: { $type: "date" }
+  }},
+  { $project: {
+      is_late: { $gt: ["$order_delivered_customer_date", "$order_estimated_delivery_date"] }
+  }},
+  { $group: {
+      _id: null,
+      eligible_orders: { $sum: 1 },
+      late_orders: { $sum: { $cond: ["$is_late", 1, 0] } },
+      on_time_orders: { $sum: { $cond: ["$is_late", 0, 1] } }
+  }},
+  { $project: {
+      _id: 0,
+      eligible_orders: 1,
+      late_orders: 1,
+      on_time_orders: 1,
+      late_rate_percent: { $multiply: [{ $divide: ["$late_orders", "$eligible_orders"] }, 100] }
+  }}
+]);
+
+// A2. Average and maximum number of days late (late orders only)
+db.orders_clean.aggregate([
+  { $match: {
+      order_status: "delivered",
+      order_delivered_customer_date: { $type: "date" },
+      order_estimated_delivery_date: { $type: "date" }
+  }},
+  { $match: { $expr: { $gt: ["$order_delivered_customer_date", "$order_estimated_delivery_date"] } } },
+  { $project: {
+      delay_days: {
+        $dateDiff: {
+          startDate: "$order_estimated_delivery_date",
+          endDate: "$order_delivered_customer_date",
+          unit: "day"
+        }
+      }
+  }},
+  { $group: {
+      _id: null,
+      late_orders: { $sum: 1 },
+      average_delay_days: { $avg: "$delay_days" },
+      maximum_delay_days: { $max: "$delay_days" }
+  }}
+]);
+
+// A3. Monthly late-delivery rate, grouped by purchase month
+db.orders_clean.aggregate([
+  { $match: {
+      order_status: "delivered",
+      order_delivered_customer_date: { $type: "date" },
+      order_estimated_delivery_date: { $type: "date" },
+      order_purchase_timestamp: { $type: "date" }
+  }},
+  { $project: {
+      purchase_month: { $dateToString: { format: "%Y-%m", date: "$order_purchase_timestamp" } },
+      is_late: { $gt: ["$order_delivered_customer_date", "$order_estimated_delivery_date"] }
+  }},
+  { $group: {
+      _id: "$purchase_month",
+      eligible_orders: { $sum: 1 },
+      late_orders: { $sum: { $cond: ["$is_late", 1, 0] } }
+  }},
+  { $project: {
+      eligible_orders: 1,
+      late_orders: 1,
+      late_rate_percent: { $multiply: [{ $divide: ["$late_orders", "$eligible_orders"] }, 100] }
+  }},
+  { $sort: { _id: 1 } }
+]);
+
+// A4. Average, minimum and maximum delivery duration from purchase to receipt
+db.orders_clean.aggregate([
+  { $match: {
+      order_status: "delivered",
+      order_purchase_timestamp: { $type: "date" },
+      order_delivered_customer_date: { $type: "date" }
+  }},
+  { $project: {
+      delivery_days: {
+        $dateDiff: {
+          startDate: "$order_purchase_timestamp",
+          endDate: "$order_delivered_customer_date",
+          unit: "day"
+        }
+      }
+  }},
+  { $group: {
+      _id: null,
+      delivered_orders: { $sum: 1 },
+      average_delivery_days: { $avg: "$delivery_days" },
+      minimum_delivery_days: { $min: "$delivery_days" },
+      maximum_delivery_days: { $max: "$delivery_days" }
+  }}
+]);
+
+// A5. State-wise late-delivery rate
+// $match first to reduce the number of records entering the lookup.
+// Only states with at least 100 eligible delivered orders are shown.
+db.orders_clean.aggregate([
+  { $match: {
+      order_status: "delivered",
+      order_delivered_customer_date: { $type: "date" },
+      order_estimated_delivery_date: { $type: "date" }
+  }},
+  { $lookup: {
+      from: "customers_clean",
+      localField: "customer_id",
+      foreignField: "customer_id",
+      as: "customer"
+  }},
+  { $unwind: "$customer" },
+  { $project: {
+      state: "$customer.customer_state",
+      is_late: { $gt: ["$order_delivered_customer_date", "$order_estimated_delivery_date"] }
+  }},
+  { $group: {
+      _id: "$state",
+      eligible_orders: { $sum: 1 },
+      late_orders: { $sum: { $cond: ["$is_late", 1, 0] } }
+  }},
+  { $match: { eligible_orders: { $gte: 100 } } },
+  { $project: {
+      eligible_orders: 1,
+      late_orders: 1,
+      late_rate_percent: { $multiply: [{ $divide: ["$late_orders", "$eligible_orders"] }, 100] }
+  }},
+  { $sort: { late_rate_percent: -1 } }
+]);
+
+// ============================================================
+// B. CUSTOMER ANALYSIS
+// customer_unique_id identifies a customer across order-specific customer_id values.
+// ============================================================
+
+// B1. Count unique customers by state
+db.customers_clean.aggregate([
+  { $group: { _id: { state: "$customer_state", unique_customer: "$customer_unique_id" } } },
+  { $group: { _id: "$_id.state", unique_customers: { $sum: 1 } } },
+  { $sort: { unique_customers: -1 } }
+]);
+
+// B2. Top 10 cities by unique customers
+db.customers_clean.aggregate([
+  { $group: { _id: { city: "$customer_city", unique_customer: "$customer_unique_id" } } },
+  { $group: { _id: "$_id.city", unique_customers: { $sum: 1 } } },
+  { $sort: { unique_customers: -1 } },
+  { $limit: 10 }
+]);
+
+// B3. One-time vs repeat customers
+// The number of customer records per customer_unique_id is used as an order-record proxy.
+db.customers_clean.aggregate([
+  { $group: { _id: "$customer_unique_id", order_records: { $sum: 1 } } },
+  { $group: {
+      _id: {
+        $cond: [
+          { $gt: ["$order_records", 1] },
+          "Repeat customer",
+          "One-time customer"
+        ]
+      },
+      customers: { $sum: 1 }
+  }},
+  { $sort: { customers: -1 } }
+]);
+
+// ============================================================
+// C. PAYMENT ANALYSIS — NO $lookup
+// A payment record is not necessarily a unique order.
+// payment_value is in Brazilian reais (R$).
+// ============================================================
+
+// C1. Most-used payment methods and total payment value
+db.payments_clean.aggregate([
+  { $group: {
+      _id: "$payment_type",
+      payment_records: { $sum: 1 },
+      total_payment_value_brl: { $sum: "$payment_value" }
+  }},
+  { $sort: { payment_records: -1 } }
+]);
+
+// C2. Percentage contribution to total payment value by payment method
+db.payments_clean.aggregate([
+  { $group: { _id: "$payment_type", method_value: { $sum: "$payment_value" } } },
+  { $group: {
+      _id: null,
+      methods: { $push: { payment_type: "$_id", method_value: "$method_value" } },
+      grand_total: { $sum: "$method_value" }
+  }},
+  { $unwind: "$methods" },
+  { $project: {
+      _id: 0,
+      payment_type: "$methods.payment_type",
+      method_value: "$methods.method_value",
+      total_value: "$grand_total",
+      value_share_percent: {
+        $multiply: [{ $divide: ["$methods.method_value", "$grand_total"] }, 100]
+      }
+  }},
+  { $sort: { value_share_percent: -1 } }
+]);
+
+// C3. Average payment value by payment method
+db.payments_clean.aggregate([
+  { $group: {
+      _id: "$payment_type",
+      payment_records: { $sum: 1 },
+      average_payment_value_brl: { $avg: "$payment_value" },
+      total_payment_value_brl: { $sum: "$payment_value" }
+  }},
+  { $sort: { average_payment_value_brl: -1 } }
+]);
+
+// C4. Payment records and total value by instalment count
+db.payments_clean.aggregate([
+  { $group: {
+      _id: "$payment_installments",
+      payment_records: { $sum: 1 },
+      total_payment_value_brl: { $sum: "$payment_value" }
+  }},
+  { $sort: { _id: 1 } }
+]);
+
+// C5. Average payment value by instalment count
+db.payments_clean.aggregate([
+  { $group: {
+      _id: "$payment_installments",
+      payment_records: { $sum: 1 },
+      average_payment_value_brl: { $avg: "$payment_value" }
+  }},
+  { $sort: { _id: 1 } }
+]);
+
+// ============================================================
+// D. RECONCILIATION / SUMMARY COUNTS
+// ============================================================
+
+// D1. Total payment records and total payment value
+db.payments_clean.aggregate([
+  { $group: {
+      _id: null,
+      payment_records: { $sum: 1 },
+      total_payment_value_brl: { $sum: "$payment_value" }
+  }}
+]);
+
+// D2. Orders by order status
+db.orders_clean.aggregate([
+  { $group: { _id: "$order_status", order_count: { $sum: 1 } } },
+  { $sort: { order_count: -1 } }
+]);
+
+// D3. Count documents in the main clean collections
+print("Clean orders:", db.orders_clean.countDocuments({}));
+print("Clean customers:", db.customers_clean.countDocuments({}));
+print("Clean payments:", db.payments_clean.countDocuments({}));
+
+// ============================================================
+// END OF ASSIGNMENT 2 QUERIES
+// ============================================================
